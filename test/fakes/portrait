@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "$FAKE_NODE" "${0%/*}/portrait.mjs" "$@"

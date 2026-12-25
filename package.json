@@ -1,0 +1,15 @@
+{
+  "name": "maskreveal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One masked photo, three AI guesses, one video. A local macOS app.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "scripts/start.sh",
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "check-private": "scripts/check-private.sh"
+  }
+}

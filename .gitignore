@@ -1,0 +1,22 @@
+# build output
+/build/
+/dist/
+/bin/
+/tools/out/
+node_modules/
+# local data and process material: never commit
+*.log
+*.jsonl
+.env
+.env.*
+*.mp4
+*.mov
+*.heic
+*.part
+*.invalid
+/test-output/
+.DS_Store
+# the bundled example media is published on purpose
+!/assets/example/wide.mp4
+!/assets/example/tall.mp4
+!/docs/demo-en.mp4

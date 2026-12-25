@@ -1,0 +1,16 @@
+name: Bug report / 问题反馈
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened? / 发生了什么
+      description: Steps, what you expected, and the exact message. Do not attach photos of people or account details. 不要附人像照片或账号信息。
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: macOS version and chip / 系统版本和芯片
+  - type: input
+    attributes:
+      label: Browser, Node.js, FFmpeg and Codex CLI versions / 版本

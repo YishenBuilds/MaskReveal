@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口罩背后 · 视频工作台</title>
+<link rel="stylesheet" href="studio.css">
+<header><div class="wrap"><div class="brand"><i></i><b data-i18n="brand">口罩背后</b></div><span data-i18n="subtitle">视频工作台</span><button id="info" data-i18n="info">使用与费用</button><button id="language" data-i18n="switch">English</button></div></header>
+<main class="wrap">
+<section class="panel">
+<h1 data-i18n="title">制作你的短片</h1>
+<p data-i18n="intro">上传同一个人的 1 至 5 张口罩照，<br>让 AI 想象三种不同的表情。</p>
+<details id="env" hidden><summary></summary><ul></ul><button id="recheck" data-i18n="envAgain">重新检测</button></details>
+<input type="file" id="files" hidden multiple accept="image/png,image/jpeg,image/webp,image/heic,image/heif,.heic,.heif">
+<button id="drop"><b class="plus">＋</b><strong data-i18n="drop">选择或拖入照片</strong><small data-i18n="formats">JPG、PNG、HEIC、WebP · 每张 20 MB 内</small></button>
+<div id="chosen" hidden><div id="thumbs"></div><div class="row"><small id="hint">点照片设为主图</small><button id="reset" data-i18n="clear">清空</button></div></div>
+<div class="row label"><strong data-i18n="output">输出画幅</strong><small data-i18n="fps">MP4 · 30 帧/秒</small></div>
+<div id="formats"><button data-type="wide" aria-pressed="true"><i></i><span data-i18n="wide">横屏 16∶9</span></button><button data-type="tall" aria-pressed="false"><i></i><span data-i18n="tall">竖屏 9∶16</span></button></div>
+<button id="make" class="action">一键生成视频</button>
+<button id="demo" data-i18n="demo" hidden>用示例照片试做</button>
+<div id="progress" hidden><div class="row"><span id="note" role="status"></span><button id="cancel" data-i18n="cancel">取消</button></div><progress max="100"></progress></div>
+<div role="alert" id="error"></div>
+<small id="privacy" data-i18n="privacy">请使用本人或已获授权的照片。生成时照片会发送至 OpenAI，使用当前 Codex 额度。视频在本机合成。</small>
+</section>
+<section class="preview">
+<div class="row"><h2 id="heading">原片预览</h2><small id="spec">1920 × 1080　/　00:32</small></div>
+<div class="stage"><video id="video" controls playsinline preload="metadata" hidden></video>
+<div id="empty" hidden><i></i><p data-i18n="empty"></p></div>
+<div id="calibrate" hidden><p data-i18n="calibrate">在照片上从左到右点选两个瞳孔</p><canvas id="eyes" width="1500" height="2000"></canvas><button id="undo" data-i18n="undo">重新选点</button></div>
+</div>
+<div id="scenes"></div>
+<div id="redo" hidden>
+<div class="row"><strong data-i18n="redoTitle">单张重做</strong><small data-i18n="redoCost">每重做一张消耗 1 次生图</small></div>
+<div id="results"></div>
+<div id="ask" hidden><p></p><div></div></div>
+</div>
+<div class="row foot"><small data-i18n="disclaimer">AI 模拟，仅呈现可能的样貌。</small><a id="save" class="action" data-i18n="save" hidden>保存 MP4</a></div>
+</section>
+</main>
+<dialog id="help"><div class="row"><h2 data-i18n="helpTitle">使用与费用</h2><button id="close" data-i18n="close">关闭</button></div>
+<div id="topics"></div>
+</dialog>
+<script type="module" src="studio.js"></script>
+</html>
