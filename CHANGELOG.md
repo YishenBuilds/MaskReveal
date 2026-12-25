@@ -1,9 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- New icon in the app, the interface and both READMEs
-
 ## 1.0.0
 
 First public version, made from a working local prototype.

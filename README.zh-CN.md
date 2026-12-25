@@ -126,4 +126,4 @@ scripts/build.sh         # 生成 dist/MaskReveal.app
 scripts/check-private.sh # 提交前扫描个人信息
 ```
 
-参见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码和配乐按 [MIT](LICENSE) 开源；图标用 Muse AI 制作；第三方说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+参见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码、图标和配乐按 [MIT](LICENSE) 开源；第三方说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

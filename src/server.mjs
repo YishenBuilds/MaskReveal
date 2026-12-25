@@ -184,7 +184,7 @@ const server=createServer(async(req,res)=>{
   if(post&&req.headers.origin!==origin){res.writeHead(403);res.end();return}
   last=Date.now()
   const route=url.slice(base.length)||'studio.html'
-  if(!post&&['studio.html','studio.js','studio.css','i18n.js','logo.png'].includes(route))return serve(req,res,path.join(web,route))
+  if(!post&&['studio.html','studio.js','studio.css','i18n.js'].includes(route))return serve(req,res,path.join(web,route))
   if(!post&&route.startsWith('example/')&&exampleMedia.includes(route.slice(8))&&fs.existsSync(path.join(example,route.slice(8))))return serve(req,res,path.join(example,route.slice(8)))
   if(route==='example'&&!post)return json({input:hasExample(exampleInputs),preview:hasExample(exampleMedia)})
   if(route==='env'&&!post)return json({items:await checkEnv({portrait:helper})})
