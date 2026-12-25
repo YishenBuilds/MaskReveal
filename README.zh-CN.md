@@ -1,10 +1,10 @@
+[English](README.md) | **简体中文**
+
 <img src="docs/logo.png" width="96" alt="口罩背后图标">
 
 # 口罩背后（MaskReveal）
 
 **一张口罩照，三种 AI 想象，一键生成视频。**
-
-[English](README.md)
 
 一个 macOS 小应用：给它一张你戴口罩的照片，它调用你自己安装并登录的
 [Codex CLI](https://github.com/openai/codex) 生成图片，想象口罩下面的三种表情，再在你的电脑上合成一段 32 秒的视频。

@@ -1,10 +1,10 @@
+**English** | [简体中文](README.zh-CN.md)
+
 <img src="docs/logo.png" width="96" alt="MaskReveal logo">
 
 # MaskReveal (口罩背后)
 
 **One masked photo, three AI guesses, one video.**
-
-[中文说明](README.zh-CN.md)
 
 A small macOS app: give it a photo of yourself wearing a face mask, it asks your own
 [Codex CLI](https://github.com/openai/codex) to imagine three expressions under the
