@@ -18,7 +18,12 @@ mkdir -p "$APP/Contents/MacOS" "$RES/bin"
 swiftc -O -target "$TARGET" "$ROOT/macos/Launcher.swift" -o "$APP/Contents/MacOS/MaskReveal"
 cp "$ROOT/build/bin/portrait" "$RES/bin/portrait"
 rm -rf "$ROOT/build/Studio.iconset"
-swift "$ROOT/macos/Icon.swift" "$ROOT/build/Studio.iconset"
+mkdir -p "$ROOT/build/Studio.iconset"
+for size in 16 32 128 256 512; do
+  sips -z "$size" "$size" "$ROOT/macos/icon.png" --out "$ROOT/build/Studio.iconset/icon_${size}x${size}.png" >/dev/null
+  double=$((size * 2))
+  sips -z "$double" "$double" "$ROOT/macos/icon.png" --out "$ROOT/build/Studio.iconset/icon_${size}x${size}@2x.png" >/dev/null
+done
 iconutil -c icns "$ROOT/build/Studio.iconset" -o "$RES/Studio.icns"
 cp "$ROOT/macos/Info.plist" "$APP/Contents/Info.plist"
 cp -R "$ROOT/macos/en.lproj" "$ROOT/macos/zh-Hans.lproj" "$RES/"

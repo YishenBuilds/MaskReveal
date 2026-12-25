@@ -1,6 +1,7 @@
 # Third-party notices
 
-MaskReveal's own code, icon and soundtrack are released under the MIT License.
+MaskReveal's own code and soundtrack are released under the MIT License.
+The icon was made for this project with Muse AI.
 The repository bundles no third-party code, fonts, samples or models.
 
 ## Required software (installed by you, not distributed with this repository)

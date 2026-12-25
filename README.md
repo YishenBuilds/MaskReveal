@@ -173,5 +173,5 @@ scripts/build.sh         # dist/MaskReveal.app
 scripts/check-private.sh # scan for personal data before committing
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Code, icon and soundtrack are
-[MIT licensed](LICENSE); see [third-party notices](THIRD_PARTY_NOTICES.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Code and soundtrack are
+[MIT licensed](LICENSE); the icon was made with Muse AI; see [third-party notices](THIRD_PARTY_NOTICES.md).

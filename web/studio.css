@@ -12,7 +12,7 @@ header .wrap,.brand,.row{display:flex;align-items:center}
 header .wrap{height:76px;gap:18px}
 .brand{font-size:21px;font-weight:750;letter-spacing:1.5px;gap:12px}
 .brand b{font-weight:inherit}
-.brand i{width:32px;height:25px;display:inline-block;background:linear-gradient(135deg,transparent 19%,var(--accent) 19% 34%,transparent 34% 42%,var(--accent) 42% 57%,transparent 57% 65%,var(--accent) 65% 80%,transparent 80%)}
+.brand i{width:40px;height:28px;display:inline-block;background:url(logo.png) center/contain no-repeat}
 header span{font-size:14px;color:var(--muted);padding-left:18px;border-left:1px solid var(--edge)}
 header button{color:#cfcec9;font-size:14px}
 #info{margin-left:auto}
