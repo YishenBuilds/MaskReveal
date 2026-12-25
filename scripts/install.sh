@@ -33,7 +33,7 @@ ask() {
 [ "$(uname -s)" = Darwin ] || { say "目前只支持 macOS。" "Only macOS is supported for now."; exit 1; }
 VERSION="$(sw_vers -productVersion)"
 ARCH="$(uname -m)"
-say "系统：macOS $VERSION（$ARCH）" "System: macOS $VERSION ($ARCH)"
+say "系统：macOS ${VERSION}（${ARCH}）" "System: macOS $VERSION ($ARCH)"
 [ "${VERSION%%.*}" -ge 11 ] || { say "需要 macOS 11 或更高版本。" "macOS 11 or later is required."; exit 1; }
 if [ "${VERSION%%.*}" != 26 ] || [ "$ARCH" != arm64 ]; then
   say "提示：目前只在 macOS 26 / Apple 芯片上测试过。" "Note: only tested on macOS 26 with Apple silicon."
@@ -54,7 +54,7 @@ need() { # name, check, brew arguments...
   if "$test"; then say "已就绪：$name" "Ready: $name"; return; fi
   say "缺少：$name" "Missing: $name"
   if ! command -v brew >/dev/null; then
-    say "请先按 https://brew.sh 安装 Homebrew，再运行本脚本；或自行安装 $name。" \
+    say "请先按 https://brew.sh 安装 Homebrew，再运行本脚本；或自行安装 ${name}。" \
         "Install Homebrew first (https://brew.sh) and run this script again, or install $name yourself."
     exit 1
   fi

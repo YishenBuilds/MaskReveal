@@ -21,7 +21,8 @@ function sandbox({codex}){
  for(const name of ['ffmpeg','ffprobe'])script(path.join(bin,name),'exit 0')
  script(path.join(bin,'brew'),`echo "brew $*" >> "${log}"`)
  if(codex)script(path.join(bin,'codex'),`echo "codex $*" >> "${log}"\n[ "$*" = "login status" ] && exit 1\nexit 0`)
- const env={...process.env,PATH:bin+':/usr/bin:/bin:/usr/sbin:/sbin'}
+ // Terminal's usual locale. In it, macOS's bash 3.2 reads non-ASCII bytes after $NAME as part of the name.
+ const env={...process.env,LC_ALL:'en_US.UTF-8',PATH:bin+':/usr/bin:/bin:/usr/sbin:/sbin'}
  const args=[path.join(dir,'scripts','install.sh'),'--dest',dest,'--no-open']
  return {dir,dest,
   calls:()=>fs.existsSync(log)?fs.readFileSync(log,'utf8').trim().split('\n'):[],
@@ -64,3 +65,7 @@ for(const [name,run] of [['answering no',box=>box.answer('n')],['no terminal',bo
   }finally{box.remove()}
  })
 }
+test('shell scripts put braces around variables followed by non-ASCII text',()=>{
+ const files=['Install.command',...fs.readdirSync(path.join(root,'scripts')).filter(f=>f.endsWith('.sh')).map(f=>path.join('scripts',f))]
+ for(const f of files)assert.doesNotMatch(fs.readFileSync(path.join(root,f),'utf8'),/\$[A-Za-z_]\w*[^\x00-\x7F]/,f)
+})
