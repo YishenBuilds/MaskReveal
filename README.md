@@ -159,10 +159,11 @@ and refuses other origins. A native Swift launcher starts it. Code: `src/` (serv
 
 Tested on **macOS 26, Apple silicon**, with Node.js 26, FFmpeg 9 and Google Chrome:
 build and install, the automated tests (with a stand-in for Codex), and wide and tall
-export in both languages. The build targets macOS 11+, but **other macOS versions,
-Intel Macs, other browsers and real image generation with this repository's build are
-not yet verified.** The generation command comes unchanged from the working prototype
-this project was made from.
+export in both languages. One full run with real Codex image generation also passed: a
+single photo of a fictional person, three expressions, wide and tall export, about nine
+minutes in total. The build targets macOS 11+, but **other macOS versions, Intel Macs,
+other browsers, and redoing one image or using several reference photos with real Codex
+generation are not yet verified.**
 
 ## Development
 

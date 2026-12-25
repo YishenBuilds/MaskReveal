@@ -116,7 +116,7 @@ flowchart LR
 
 ## 已测试范围
 
-在 **macOS 26 / Apple 芯片**上测试过（Node.js 26、FFmpeg 9、Google Chrome）：构建和安装、自动化测试（用假的 Codex）、中英文的横竖屏导出。构建目标是 macOS 11 以上，但**其他 macOS 版本、Intel Mac、其他浏览器、以及用本仓库构建出的应用做真实生图，都还没有验证**。生图命令沿用本项目所基于的可用原型，未改动。
+在 **macOS 26 / Apple 芯片**上测试过（Node.js 26、FFmpeg 9、Google Chrome）：构建和安装、自动化测试（用假的 Codex）、中英文的横竖屏导出。用真实的 Codex 生图也完整跑通过一次：一张虚构人物的照片，生成三种表情并导出横屏和竖屏，共约 9 分钟。构建目标是 macOS 11 以上，但**其他 macOS 版本、Intel Mac、其他浏览器，以及用真实 Codex 单张重做、使用多张参考照，都还没有验证**。
 
 ## 开发
 
